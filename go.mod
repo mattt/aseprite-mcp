@@ -2,6 +2,8 @@ module github.com/mattt/aseprite-mcp
 
 go 1.25.0
 
+toolchain go1.27.4
+
 require github.com/modelcontextprotocol/go-sdk v1.7.0
 
 require (
